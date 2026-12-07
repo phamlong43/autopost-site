@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AutoPost — schedule and publish your TikTok content</title>
+<style>
+  :root{--bg:#0b1a1a;--card:#0f2626;--fg:#eaf7f5;--muted:#9fc3bf;--accent:#19c8b0}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:linear-gradient(160deg,#04100f,#0e2f2c 60%,#0b3a35);color:var(--fg);min-height:100vh}
+  .wrap{max-width:860px;margin:0 auto;padding:56px 24px 72px}
+  header{display:flex;align-items:center;gap:16px}
+  .logo{width:64px;height:64px;border-radius:18px;background:linear-gradient(140deg,#0e3b37,#19c8b0);display:grid;place-items:center;font-size:30px;font-weight:700}
+  h1{font-size:34px;margin:0}
+  .tag{color:var(--muted);margin-top:6px}
+  .card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);border-radius:18px;padding:24px 26px;margin-top:28px}
+  h2{font-size:19px;margin:0 0 12px}
+  p,li{line-height:1.65;color:#d6ece9}
+  ol{padding-left:20px;margin:0}
+  .row{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+  a.btn{display:inline-block;padding:12px 20px;border-radius:12px;text-decoration:none;font-weight:600;background:var(--accent);color:#05201d}
+  a.ghost{background:transparent;border:1px solid rgba(255,255,255,.25);color:var(--fg)}
+  footer{margin-top:40px;color:var(--muted);font-size:14px;text-align:center}
+  footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">▶</div>
+    <div>
+      <h1>AutoPost</h1>
+      <div class="tag">Schedule once, publish to TikTok on time.</div>
+    </div>
+  </header>
+
+  <div class="card">
+    <h2>What AutoPost does</h2>
+    <p>AutoPost is a personal publishing tool for creators and small businesses who manage their own TikTok accounts. You prepare a video or photo post, choose a time, and AutoPost publishes it through TikTok's official Content Posting API using the account you authorized.</p>
+  </div>
+
+  <div class="card">
+    <h2>How it works</h2>
+    <ol>
+      <li>Sign in with TikTok (Login Kit) and authorize the account you want to publish to.</li>
+      <li>Upload the video or photos, add the caption and privacy setting.</li>
+      <li>Pick a time, or publish right away.</li>
+      <li>AutoPost sends the post through TikTok's Content Posting API and shows you the published post ID and status.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>Permissions we ask for</h2>
+    <p><strong>user.info.basic</strong> — to show which TikTok account is connected.<br>
+    <strong>video.upload</strong> — to upload a draft video into the creator's TikTok inbox.<br>
+    <strong>video.publish</strong> — to publish a video or photo post directly to the authorized account.</p>
+    <p>AutoPost never receives your TikTok password, and never posts to an account you have not authorized.</p>
+  </div>
+
+  <div class="row">
+    <a class="btn" href="privacy.html">Privacy Policy</a>
+    <a class="btn ghost" href="terms.html">Terms of Service</a>
+  </div>
+
+  <footer>
+    AutoPost · operated by Pham Long (Hanh) · <a href="mailto:autopost.hanh@gmail.com">autopost.hanh@gmail.com</a>
+  </footer>
+</div>
+</body>
+</html>
